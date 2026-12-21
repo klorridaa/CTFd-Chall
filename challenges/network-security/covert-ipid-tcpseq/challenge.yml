@@ -1,5 +1,5 @@
 name: "Header yang Berbisik"
-category: "Network"
+category: Network Security
 value: 500
 type: dynamic
 initial: 500

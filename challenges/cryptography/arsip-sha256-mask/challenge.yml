@@ -1,5 +1,5 @@
 name: "Brankas Arsip SHA"
-category: "Crypto"
+category: Cryptography
 value: 350
 type: dynamic
 initial: 350

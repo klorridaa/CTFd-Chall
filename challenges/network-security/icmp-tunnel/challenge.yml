@@ -1,5 +1,5 @@
 name: "Ping yang Terlalu Banyak"
-category: "Network"
+category: Network Security
 value: 350
 type: dynamic
 initial: 350

@@ -1,5 +1,5 @@
 name: "Arsip Berlapis"
-category: "Crypto"
+category: Cryptography
 value: 500
 type: dynamic
 initial: 500

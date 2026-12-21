@@ -1,0 +1,12 @@
+{
+  "q": 2,
+  "slug": "arsip-sha256-mask",
+  "prefix": "rmI_",
+  "suffix_len": 6,
+  "charset": "?l?d (huruf kecil a-z dan angka 0-9)",
+  "password": "rmI_2xrx1j",
+  "hash": "f663e296ceb27b1ceb1aacfb6d31f8a9b0e1fcbc45f3604eea0a6db83d4dff9d",
+  "flag": "flag{sh4_256_m4sk_thwtjy}",
+  "mode": 1400,
+  "algo": "SHA-256"
+}

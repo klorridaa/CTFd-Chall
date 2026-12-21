@@ -1,0 +1,17 @@
+{
+  "q": 5,
+  "slug": "dns-exfil-rumah-sakit",
+  "flag": "flag{dn5_3xf1l_x0r_ch4nk3d_58h31}",
+  "xor_key": 90,
+  "xor_key_hex": "0x5a",
+  "domain": "sync.evil-cdn.net",
+  "chunks": [
+    "3c363b3d213e",
+    "346f0569223c",
+    "6b3605226a28",
+    "0539326e3431",
+    "693e056f6232",
+    "696b27"
+  ],
+  "total_packets": 1598
+}

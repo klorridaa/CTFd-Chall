@@ -1,0 +1,32 @@
+name: "Katalog yang Bocor"
+category: "Web"
+value: 500
+type: dynamic
+initial: 500
+decay: 20
+minimum: 100
+state: visible
+description: |
+  Sebuah toko sekolah punya fitur pencarian barang berdasarkan ID. Developer menambahkan filter kata kunci agar tidak bisa disuntik SQL.
+
+  Layanan: http://100.74.189.55:31003
+
+  File pendukung: `source.zip`
+
+  Tugasmu: bypass filter tersebut dan ambil data rahasia yang tersimpan di database.
+
+  Format flag: `flag{...}`
+
+connection_info: "http://100.74.189.55:31003"
+
+flags:
+  - "flag{bl1nd_sql1_f1lt3r_byp4ss_ui25}"
+
+hints:
+  - content: "Baca source untuk melihat filter yang dipasang. Pikirkan cara melewati filter spasi dan kata kunci yang diblokir."
+    cost: 0
+  - content: "Kamu tidak perlu UNION/OR/AND. Gunakan CASE WHEN dengan komentar SQL untuk mengganti spasi, lalu amati perbedaan respons true/false."
+    cost: 0
+
+files:
+  - public/source.zip

@@ -1,0 +1,28 @@
+name: "Jejak Injeksi di Log"
+category: "Forensics"
+value: 350
+type: dynamic
+initial: 350
+decay: 20
+minimum: 100
+state: visible
+description: |
+  Admin web toko online melihat lonjakan trafik aneh ke endpoint produk. Ia menyimpan log akses mentah sebelum aplikasi dimatikan untuk investigasi.
+
+  File yang diberikan: `access.log`.
+
+  Tugasmu: analisis log tersebut, pahami apa yang dilakukan penyerang, lalu rekonstruksi data yang dicuri.
+
+  Format flag: `flag{...}`
+
+flags:
+  - "flag{bl1nd_sql1_l0g_r3c0n_0qplz}"
+
+hints:
+  - content: "Cari pola request yang sangat berulang ke endpoint yang sama dari IP yang sama. Perhatikan perbedaan respons server."
+    cost: 0
+  - content: "Penyerang mengekstrak data karakter per karakter. Bandingkan request yang mendapat respons 'berhasil' dengan yang tidak."
+    cost: 0
+
+files:
+  - public/access.log

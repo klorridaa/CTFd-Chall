@@ -1,0 +1,25 @@
+{
+  "q": 3,
+  "slug": "arsip-berlapis-hash",
+  "stage1": {
+    "prefix": "ESU_",
+    "suffix_len": 5,
+    "charset": "?l?d (huruf kecil a-z dan angka 0-9)",
+    "password": "ESU_5ylm3",
+    "salt": "qiulvc5u",
+    "hash": "d23edb6e3f15e2ac98d4db6c09b1df1a063c4e4043ed3c0476d80b37d98d3f37:qiulvc5u",
+    "mode": 1410,
+    "algo": "SHA-256 salted (sha256($pass.$salt))"
+  },
+  "stage2": {
+    "prefix": "54U_",
+    "suffix_len": 4,
+    "charset": "?l?d (huruf kecil a-z dan angka 0-9)",
+    "password": "54U_0v3t",
+    "salt": "1k9n9ayc",
+    "hash": "$6$1k9n9ayc$PMp0RsRX85gclIC1HoucvYyQBdQQJQ00Ggwz7RQIaZYlLWoU3sOPRdH7MEO6sMkzNH6mfeU4./jVu.dxEHct/.",
+    "mode": 1800,
+    "algo": "sha512crypt ($6$)"
+  },
+  "flag": "flag{tw0_st4g3_h4sh_cr4ck_jx31}"
+}

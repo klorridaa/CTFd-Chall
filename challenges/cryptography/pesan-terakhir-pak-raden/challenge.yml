@@ -1,0 +1,22 @@
+name: Pesan Terakhir Pak Raden
+category: Cryptography
+description: |-
+  Pak Raden pensiun sebagai operator radio desa. Ia terkenal karena selalu
+  menyimpan pesan penting dengan "sandian angka tiga"-nya.
+
+  Suatu pagi kamu menemukan catatan kecil di laci meja kayunya:
+
+  > "Nak, aku menggeser setiap huruf tiga langkah ke depan waktu menulis.
+  >  Kau tinggal menggesernya kembali tiga langkah.
+  >  Pesan untukmu: `iodj{f3v4u_vk1iw}`"
+
+  Berkas `pesan_raden.txt` berisi pesan yang sama kalau kamu lebih nyaman membaca dari file.
+
+  Flag menggunakan format `flag{...}`.
+value: 100
+type: standard
+state: visible
+flags:
+- flag{c3s4r_sh1ft}
+files:
+- public/pesan_raden.txt

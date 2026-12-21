@@ -1,0 +1,28 @@
+name: "Unduhan yang Terpecah"
+category: "Network"
+value: 350
+type: dynamic
+initial: 350
+decay: 20
+minimum: 100
+state: visible
+description: |
+  Analis jaringan menangkap aktivitas mencurigakan: ada sesi FTP dan beberapa unduhan HTTP ke file yang sama. Hasil unduhan tampak tidak berurutan.
+
+  File yang diberikan: `http.pcapng`
+
+  Tugasmu: rekonstruksi file yang diunduh dan temukan isinya.
+
+  Format flag: `flag{...}`
+
+flags:
+  - "flag{http_r4ng3_f7p_p4ssw0rd_pqu2}"
+
+hints:
+  - content: "Ada dua protokol penting di capture ini. Salah satunya memberi petunjuk untuk membuka hasil unduhan."
+    cost: 0
+  - content: "Perhatikan request HTTP dengan header Range dan respons 206 Partial Content. Gabungkan berdasarkan offset, lalu buka arsip ZIP dengan password yang terlihat di trafik FTP."
+    cost: 0
+
+files:
+  - public/http.pcapng

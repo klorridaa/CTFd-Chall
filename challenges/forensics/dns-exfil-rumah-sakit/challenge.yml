@@ -1,0 +1,28 @@
+name: "Bisikan DNS Malam Hari"
+category: "Forensics"
+value: 350
+type: dynamic
+initial: 350
+decay: 20
+minimum: 100
+state: visible
+description: |
+  Tim keamanan jaringan rumah sakit melihat lonjakan query DNS aneh dari satu workstation di jam jaga malam. Traffic biasa (web, update, DNS normal) juga ikut terekam, jadi analis harus bisa memilah mana yang mencurigakan.
+
+  File yang diberikan: `traffic.pcap`.
+
+  Tugasmu: analisis trafik tersebut dan temukan data yang dibocorkan.
+
+  Format flag: `flag{...}`
+
+flags:
+  - "flag{dn5_3xf1l_x0r_ch4nk3d_58h31}"
+
+hints:
+  - content: "Fokus ke query DNS yang menuju domain yang tidak seperti lalu lintas normal. Perhatikan pola label pada subdomain."
+    cost: 0
+  - content: "Data dipecah ke beberapa query. Setelah disusun, nilainya masih perlu diolah lagi (encoding + transformasi sederhana berbasis XOR single-byte)."
+    cost: 0
+
+files:
+  - public/traffic.pcap

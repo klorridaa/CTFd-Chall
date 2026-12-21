@@ -1,0 +1,21 @@
+name: Kode Frekuensi Malam
+category: Cryptography
+description: |-
+  Setiap malam, Pak Darto — operator radio komunitas — mengirim "kode frekuensi" ke rekannya.
+  Ia tidak memakai sandi yang rumit: setiap karakter pesan di-XOR dengan satu kata kunci yang
+  sama, lalu diulang terus-menerus.
+
+  Suatu hari rekaman pesannya tertinggal di meja:
+
+  Berkas `ciphertext.txt` berisi pesan tersebut dalam bentuk heksadesimal.
+
+  Petunjuk: kata kunci yang ia pakai adalah alat yang menjadi julukannya — **radio**.
+
+  Format flag: `flag{...}`
+value: 100
+type: standard
+state: visible
+flags:
+- flag{x0r_k3y}
+files:
+- public/ciphertext.txt

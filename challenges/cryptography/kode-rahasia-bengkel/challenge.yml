@@ -1,0 +1,17 @@
+name: Kode Rahasia Bengkel
+category: Cryptography
+description: |-
+  Pak Joko, mekanik bengkel langganan kampung, meninggalkan catatan aneh di buku kerja. Katanya cuma deretan angka, tapi murid magangnya curiga itu pesan penting.
+
+  Bisakah kamu baca isi pesannya?
+
+  Unduh file pendukung dan temukan flagnya.
+
+  Format flag: `flag{...}`
+value: 100
+type: standard
+state: visible
+flags:
+- flag{h3x_d3c0d3_m3}
+files:
+- public/secret_hex.txt

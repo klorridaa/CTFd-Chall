@@ -5,3 +5,29 @@ url = http://100.74.189.55
 # CTFCLI_ACCESS_TOKEN environment variable.
 
 [challenges]
+challenges/crypto/arsip-md5-mask = challenges/crypto/arsip-md5-mask/challenge.yml
+challenges/crypto/arsip-sha256-mask = challenges/crypto/arsip-sha256-mask/challenge.yml
+challenges/crypto/arsip-berlapis-hash = challenges/crypto/arsip-berlapis-hash/challenge.yml
+challenges/cryptography/pesan-terakhir-pak-raden = challenges/cryptography/pesan-terakhir-pak-raden/challenge.yml
+challenges/cryptography/kode-frekuensi-malam = challenges/cryptography/kode-frekuensi-malam/challenge.yml
+challenges/cryptography/kode-rahasia-bengkel = challenges/cryptography/kode-rahasia-bengkel/challenge.yml
+challenges/digital-forensics/foto-misterius-pak-rt = challenges/digital-forensics/foto-misterius-pak-rt/challenge.yml
+challenges/digital-forensics/jejak-di-log-server = challenges/digital-forensics/jejak-di-log-server/challenge.yml
+challenges/forensics/foto-tersembunyi = challenges/forensics/foto-tersembunyi/challenge.yml
+challenges/forensics/dns-exfil-rumah-sakit = challenges/forensics/dns-exfil-rumah-sakit/challenge.yml
+challenges/forensics/blind-sqli-log = challenges/forensics/blind-sqli-log/challenge.yml
+challenges/network/http-range-ftp = challenges/network/http-range-ftp/challenge.yml
+challenges/network/icmp-tunnel = challenges/network/icmp-tunnel/challenge.yml
+challenges/network/usb-hid-keyboard = challenges/network/usb-hid-keyboard/challenge.yml
+challenges/network/covert-ipid-tcpseq = challenges/network/covert-ipid-tcpseq/challenge.yml
+challenges/network/incident-chain = challenges/network/incident-chain/challenge.yml
+challenges/network-security/percakapan-di-warung-wi-fi = challenges/network-security/percakapan-di-warung-wi-fi/challenge.yml
+challenges/network-security/login-di-warnet-lama = challenges/network-security/login-di-warnet-lama/challenge.yml
+challenges/pwn/fmtstr-canary-ret2win = challenges/pwn/fmtstr-canary-ret2win/challenge.yml
+challenges/reverse/stripped-xor-rotate = challenges/reverse/stripped-xor-rotate/challenge.yml
+challenges/reverse/mini-vm = challenges/reverse/mini-vm/challenge.yml
+challenges/web/idor-encoded-id = challenges/web/idor-encoded-id/challenge.yml
+challenges/web/jwt-weak-secret = challenges/web/jwt-weak-secret/challenge.yml
+challenges/web/blind-sqli-filter = challenges/web/blind-sqli-filter/challenge.yml
+challenges/web-exploitation/panel-staf-warung = challenges/web-exploitation/panel-staf-warung/challenge.yml
+challenges/web-exploitation/gudang-rahasia = challenges/web-exploitation/gudang-rahasia/challenge.yml

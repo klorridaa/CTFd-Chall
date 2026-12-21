@@ -1,0 +1,6 @@
+{
+  "q": 9,
+  "slug": "blind-sqli-filter",
+  "flag": "flag{bl1nd_sql1_f1lt3r_byp4ss_ui25}",
+  "port": 31003
+}

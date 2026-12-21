@@ -1,0 +1,28 @@
+name: "Ping yang Terlalu Banyak"
+category: "Network"
+value: 350
+type: dynamic
+initial: 350
+decay: 20
+minimum: 100
+state: visible
+description: |
+  NOC melihat lonjakan ICMP dari satu host ke alamat luar yang tidak biasa. Trafik lain di jaringan terlihat normal, tetapi tim curiga ada data yang diselundupkan.
+
+  File yang diberikan: `icmp.pcapng`
+
+  Tugasmu: selidiki lalu lintas ICMP dan temukan data yang dikirim keluar.
+
+  Format flag: `flag{...}`
+
+flags:
+  - "flag{1cmp_tunn3l_x0r_s3q_s0rt_q2fh}"
+
+hints:
+  - content: "Fokus ke echo request/reply yang punya pola khusus (id/tujuan). Urutan paket di capture tidak selalu sama dengan urutan asli."
+    cost: 0
+  - content: "Susun ulang payload berdasarkan sequence number, lalu perhatikan bahwa isinya masih diobfuscasi dengan XOR single-byte."
+    cost: 0
+
+files:
+  - public/icmp.pcapng

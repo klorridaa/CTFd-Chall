@@ -1,0 +1,17 @@
+name: Login di Warnet Lama
+category: Network Security
+description: |-
+  Seorang operator warnet lama menemukan rekaman lalu lintas jaringan dari komputer pelanggan. Ada yang login ke layanan file transfer tanpa pengamanan.
+
+  Analisis rekaman jaringan ini dan temukan informasi rahasia yang ikut terkirim.
+
+  Unduh file pendukung untuk mulai menyelidiki.
+
+  Format flag: `flag{...}`
+value: 200
+type: standard
+state: visible
+flags:
+- flag{ftp_pl41nt3xt}
+files:
+- public/traffic.pcap

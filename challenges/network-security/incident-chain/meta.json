@@ -1,7 +1,0 @@
-{
-  "q": 20,
-  "slug": "incident-chain",
-  "flag": "flag{1nc1d3nt_ch41n_dns_3xf1l_5jxt}",
-  "xor_key": "k3yR3v!",
-  "domain": "cdn-sync-assets.com"
-}

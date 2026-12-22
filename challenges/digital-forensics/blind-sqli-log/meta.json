@@ -1,7 +1,0 @@
-{
-  "q": 6,
-  "slug": "blind-sqli-log",
-  "flag": "flag{bl1nd_sql1_l0g_r3c0n_0qplz}",
-  "attacker": "45.77.23.101",
-  "total_lines": 4850
-}

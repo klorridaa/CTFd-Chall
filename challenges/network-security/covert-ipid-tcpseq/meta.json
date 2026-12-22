@@ -1,8 +1,0 @@
-{
-  "q": 19,
-  "slug": "covert-ipid-tcpseq",
-  "flag": "flag{c0v3rt_1p1d_tcp_s3q_ch4n_x89o}",
-  "key": 61,
-  "marker_ipid_prefix": 31232,
-  "dst": "172.16.40.80"
-}

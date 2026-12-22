@@ -1,9 +1,0 @@
-{
-  "q": 13,
-  "slug": "icmp-tunnel",
-  "flag": "flag{1cmp_tunn3l_x0r_s3q_s0rt_q2fh}",
-  "key": 92,
-  "exfil_id": 4919,
-  "exfil_dst": "185.44.21.9",
-  "seq_base": 100
-}

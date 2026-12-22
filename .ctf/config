@@ -1,7 +1,8 @@
 [config]
-url = http://100.74.189.55
+url = http://100.74.189.55:8000
 # The access token is deliberately not committed to the repository.
 # For local use, add an `access_token` key here or set the
 # CTFCLI_ACCESS_TOKEN environment variable.
 
 [challenges]
+challenges/cryptography/surat-rahasia-bu-wati = challenges/cryptography/surat-rahasia-bu-wati/challenge.yml

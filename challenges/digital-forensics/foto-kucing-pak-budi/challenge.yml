@@ -1,0 +1,20 @@
+name: "Foto Kucing Pak Budi"
+category: "Digital Forensics"
+description: |
+  Pak Budi, ketua RT 05, bangga sekali dengan foto kucing kesayangannya, Mimi. Ia mengirim foto itu ke grup warga sambil bilang, "Lihat nih, Mimi juara satu lomba kucing kampung!"
+
+  Tapi Pak Budi juga dikenal suka menyelipkan catatan rahasia di dalam berkas-berkas digitalnya. Beberapa warga curiga ada pesan tersembunyi di dalam foto yang ia kirim, bukan di bagian gambar yang terlihat.
+
+  Unduh file `foto_kucing.jpg` lalu periksa berkasnya lebih dalam untuk menemukan pesan rahasia Pak Budi.
+
+  Kategori: Digital Forensics | Level: Easy | Poin: 100
+  Format flag: `flag{...}`
+value: 100
+type: standard
+state: hidden
+flags:
+  - "flag{3x1f_kuc1ng_lucu}"
+files:
+  - public/foto_kucing.jpg
+tags:
+  - easy

@@ -1,0 +1,28 @@
+name: "Operasi Paket Hantu"
+category: "Network Security"
+description: |
+  Tim respons insiden sebuah kampus mendeteksi komunikasi aneh pada segmen jaringan laboratorium. Lalu lintasnya terlihat seperti layanan pesan biasa, tetapi formatnya bukan protokol yang umum dikenal.
+
+  Analis senior sempat merekam beberapa sesi komunikasi sebelum server dipindahkan ke jaringan isolasi. Dari rekaman itu terlihat pola: ada fase awal pertukaran data, lalu pesan-pesan terenkripsi. Beberapa sesi tampak gagal mengakses area terlarang, sementara satu layanan tiruan di jaringan yang sama juga sengaja menyebarkan jejak palsu.
+
+  Tugasmu adalah menyelidiki rekaman `traffic.pcapng`, memahami cara kerja protokol tersebut, lalu berinteraksi dengan layanan yang masih aktif untuk mengambil artefak bukti yang disimpan di sisi server.
+
+  Layanan aktif: `nc 100.74.189.55 19091`
+
+  Catatan penyidik:
+  - Nilai yang dipakai server bersifat dinamis per koneksi.
+  - Jejak palsu tidak membantu penyelidikan.
+  - Fokus pada struktur paket, alur komunikasi, dan kesalahan desain protokol.
+
+  Kategori: Network Security | Level: Expert | Poin: 1000
+  Format flag: `flag{...}`
+value: 1000
+type: standard
+state: hidden
+connection_info: "nc 100.74.189.55 19091"
+flags:
+  - "flag{s1p3r_st4t3_m4ch1n3_pwn3d_7x9q}"
+files:
+  - public/traffic.pcapng
+tags:
+  - expert

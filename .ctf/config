@@ -7,3 +7,4 @@ url = http://100.74.189.55:8000
 [challenges]
 challenges/cryptography/surat-rahasia-bu-wati = challenges/cryptography/surat-rahasia-bu-wati/challenge.yml
 challenges/digital-forensics/foto-kucing-pak-budi = challenges/digital-forensics/foto-kucing-pak-budi/challenge.yml
+challenges/network-security/operasi-paket-hantu = challenges/network-security/operasi-paket-hantu/challenge.yml
